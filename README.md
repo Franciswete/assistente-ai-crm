@@ -17,7 +17,7 @@ Sistema completo de automação de atendimento ao cliente com Inteligência Arti
 1. Clone o repositório e entre na pasta do projeto:
    ```bash
    git clone https://github.com
-   cd imobiai-demo
+   cd assistente-ai-crm
    ```
 2. Crie e ative o ambiente virtual:
    ```bash
