@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AssistenteAI — Demo Atendimento & Gestão</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="toast-notificacao" class="toast">
+        <span id="toast-icone">✔</span>
+        <span id="toast-texto">Base atualizada!</span>
+    </div>
+
+    <header>
+        <div>
+            <h1>AssistenteAI Studio</h1>
+            <p id="catalogo-info">Carregando base de conhecimento...</p>
+        </div>
+
+        <div class="upload-box">
+            <input type="file" id="catalogo-file" accept=".pdf,.csv,.txt,.json,.md">
+            <button type="button" id="upload-btn">Treinar IA (Upload)</button>
+        </div>
+
+        <span class="badge">● IA Online</span>
+    </header>
+
+    <main>
+        <section class="card">
+            <div class="card-header">
+                <span>Simulador Chat do Cliente</span>
+                <button type="button" class="btn-sec" id="nova-conversa-btn">+ Novo Cliente</button>
+            </div>
+            <div id="chat-box"></div>
+            <form id="chat-form" class="chat-form">
+                <input id="msg-input" type="text" placeholder="Escreva aqui como cliente..." required>
+                <button id="send-btn" type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="card-header">
+                <span>Painel de Gestão (CRM Automático)</span>
+                <button type="button" class="btn-sec" id="atualizar-leads-btn">Atualizar</button>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Cliente</th>
+                            <th>Contacto</th>
+                            <th>Interesse</th>
+                            <th>Data / Hora</th>
+                            <th>Status</th>
+                            <th>Ação</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leads-table"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

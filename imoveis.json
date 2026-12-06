@@ -1,0 +1,23 @@
+[
+  {
+    "id": "IMV-01",
+    "titulo": "Apartamento T3 Moderno - Talatona",
+    "tipo": "Venda",
+    "preco": "$185,000",
+    "detalhes": "3 quartos (1 suíte), 2 vagas de garagem, condomínio com piscina e segurança 24h."
+  },
+  {
+    "id": "IMV-02",
+    "titulo": "Vivenda V4 com Quintal - Benfica",
+    "tipo": "Venda",
+    "preco": "$140,000",
+    "detalhes": "4 quartos, quintal amplo para 3 carros, anexo e tanque de água de 15.000L."
+  },
+  {
+    "id": "IMV-03",
+    "titulo": "Apartamento T2 Mobiliado - Ilha de Luanda",
+    "tipo": "Arrendamento",
+    "preco": "$1,500/mês",
+    "detalhes": "Totalmente mobiliado, vista mar, gerador industrial e internet fibra incluída."
+  }
+]

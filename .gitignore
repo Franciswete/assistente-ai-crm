@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+.env
+*.db
+catalogo_ativo.txt
